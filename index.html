@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Safety System - SMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginBox">
+  <h2>Smart Safety System</h2>
+  <input type="text" placeholder="Username"><br><br>
+  <input type="password" placeholder="Password"><br><br>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" style="display:none;">
+
+<header>
+  <h1>🚧 Smart Safety & Assistance System</h1>
+  <button onclick="toggleDark()">🌙 Dark Mode</button>
+</header>
+
+<div class="container">
+
+  <div class="card blue">
+    <h3>👷 Worker</h3>
+    <p>Name: Worker 1</p>
+    <p>Location: Zone A</p>
+  </div>
+
+  <div class="card green" id="gasCard">
+    <h3>🧪 Gas Monitoring</h3>
+    <p>H₂S: <span id="h2s">0</span> ppm</p>
+    <p>Methane: <span id="ch4">0</span> %</p>
+    <p>Status: <span id="status">SAFE</span></p>
+  </div>
+
+  <div class="card yellow">
+    <h3>📊 Chart</h3>
+    <canvas id="chart" width="200" height="150"></canvas>
+  </div>
+
+  <div class="card red">
+    <h3>🚨 Emergency</h3>
+    <button onclick="alert('SOS Sent!')">SEND SOS</button>
+  </div>
+
+  <div class="card purple">
+    <h3>📍 Location</h3>
+    <iframe 
+      src="https://maps.google.com/maps?q=Solapur&t=&z=13&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+  </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
